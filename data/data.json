@@ -1,0 +1,103 @@
+{
+  "personal": {
+    "name": "BASKAR R",
+    "role": "Full Stack Developer",
+    "bio": "I build pixel-perfect, engaging, and accessible digital experiences. Passionate about modern web technologies and clean design.",
+    "email": "baskarrr2001@gmail.com",
+    "phone": "+91 6383956562",
+    "location": "Pudukkotai, Tamil Nadu"
+  },
+  "socials": {
+    "github": "https://github.com/BASKAR2001",
+    "linkedin": "https://www.linkedin.com/in/baskar-r-06a97925a/",
+    "twitter": ""
+  },
+  "skills": [
+    { "category": "Frontend", "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "React", "Vue.js"] },
+    { "category": "Backend", "items": ["Node.js", "Python", "Django", "Excel"] },
+    { "category": "Tools", "items": ["Git", "Figma"] }
+  ],
+  "qualifications": [
+    {
+      "degree": "MCA",
+      "institution": "Jamal Mohamed College",
+      "year": "2018 - 2022",
+      "description": "Completed Postgraduate degree with a focus on computer applications and programming."
+    },
+    {
+      "degree": "BCA",
+      "institution": "Jamal Mohamed College",
+      "year": "2015 - 2018",
+      "description": "Completed undergraduate degree with a focus on computer applications and programming."
+    },
+    {
+      "degree": "HSC",
+      "institution": "Jawahar Matric Hr Sec School",
+      "year": "2019",
+      "description": "Completed higher secondary education."
+    },
+    {
+      "degree": "SSLC",
+      "institution": "Jawahar Matric Hr Sec School",
+      "year": "2017",
+      "description": "Completed secondary school education."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Web App Dev Using Html, Css and Javascript",
+      "issuer": "T4TEQ Software Solutions",
+      "year": "2024",
+      "link": ""
+    },
+    {
+      "name": "Programming in Python",
+      "issuer": "T4TEQ Software Solutions",
+      "year": "2024",
+      "link": "http://verify.t4teq.com/?id=BA243422422290140&vf=Verify"
+    },
+    {
+      "name": "Web App Dev Using Django",
+      "issuer": "T4TEQ Software Solutions",
+      "year": "2024",
+      "link": "http://verify.t4teq.com/?id=BA24354WB05070140&vf=Verify"
+    },
+    {
+      "name": "Python and Django Full Stack",
+      "issuer": "T4TEQ Software Solutions",
+      "year": "2024",
+      "link": "http://verify.t4teq.com/?id=BA2438B2404100140&vf=Verify"
+    }
+  ],
+  "internships": [
+    {
+      "role": "Python and Django Full Stack Web Development",
+      "company": "T4TEQ Software Solutions",
+      "duration": "June 2024 - Aug 2024",
+      "description": "I had  done  two  project during  this internship period, Project title was crime record management system and Bgmi website. HTML, CSS, JAVASCRIPT, BOOTSTRAP, DJANGO AND MYSQL had used in this project."
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Website",
+      "description": "I had completed e commerce project using html css javascript bootstrap for frontend and backend using django.",
+      "tech": ["HTML", "CSS", "JavaScript", "Django", "Bootstrap", "Mysql"],
+      "link": "#",
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Bgmi Ui Design",
+      "description": "I had completed Bgmi Ui Design project using html css javascript bootstrap for frontend and backend using django.",
+      "tech": ["HTML", "CSS", "JavaScript", "Django", "Bootstrap", "Mysql"],
+      "link": "#",
+      "image": "assets/img pubg.png"
+    },
+    {
+      "title": "Weather Explorer",
+      "description": "An interactive map-based weather tracking application using multiple public APIs for real-time forecasting.",
+      "tech": ["Vanilla JS", "OpenWeather API", "Leaflet.js"],
+      "link": "#",
+      "image": "https://images.unsplash.com/photo-1561484930-998b6a7b22e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

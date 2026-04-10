@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <meta name="description" content="Personal Portfolio demonstrating my skills and projects">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Accessible skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header" role="banner">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home" id="site-logo">HI.</a>
+            </div>
+            
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="sr-only">Menu</span>
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </button>
+
+            <nav id="primary-navigation" class="primary-navigation" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#qualifications">Qualifications</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <!-- Download Resume Button Native to HTML -->
+                    <a href="assets/resume.pdf" download="My_Resume.pdf" class="btn btn-outline" id="resume-btn">Resume</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        
+        <!-- Home Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="greeting">Hi, my name is</p>
+                    <h1 id="hero-name" class="title-large">BASKAR R</h1>
+                    <h2 id="hero-role" class="subtitle">I build things for the web.</h2>
+                    <p id="hero-bio" class="bio-short">I'm a developer specializing in building (and occasionally designing) exceptional digital experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                    </div>
+                </div>
+                <!-- Dynamic abstract shape instead of image to fit the theme -->
+                <div class="hero-graphic">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section bg-alt">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text" id="about-content">
+                        <!-- Loaded via JS -->
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" style="font-size: 2.2rem;">Fresher</span>
+                            <span class="stat-label">Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div id="skills-container" class="skills-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Qualifications & Certifications Section (Combined for Layout) -->
+        <section id="qualifications" class="qualifications section bg-alt">
+            <div class="container">
+                <h2 class="section-title">Journey & Qualifications</h2>
+                
+                <div class="timeline-grid">
+                    <!-- Education -->
+                    <div class="timeline-column">
+                        <h3 class="column-title">Education</h3>
+                        <div id="education-container" class="timeline">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Internships/Experience -->
+                    <div class="timeline-column">
+                        <h3 class="column-title">Internships</h3>
+                        <div id="internships-container" class="timeline">
+                             <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certifications-wrapper">
+                    <h3 class="column-title text-center">Certifications</h3>
+                    <div id="certifications-container" class="cert-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div id="projects-container" class="projects-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-alt">
+            <div class="container">
+                <h2 class="section-title text-center">Get In Touch</h2>
+                <p class="contact-subtitle text-center">I'm currently looking for new opportunities, my inbox is always open.</p>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info" id="contact-info-container">
+                        <!-- Populated by JS for email, phone etc-->
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder="">
+                                <span class="error-msg">Please enter your name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="">
+                                <span class="error-msg">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Hello..."></textarea>
+                                <span class="error-msg">Please enter a message.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                            <div id="form-success" class="form-success hidden">Message sent successfully! (Simulated)</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-content">
+            <div class="social-links" id="social-links-container">
+                <!-- Populated by JS -->
+            </div>
+            <p class="copyright">&copy; <span id="current-year"></span> BASKAR R</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
